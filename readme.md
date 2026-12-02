@@ -1,7 +1,31 @@
-# Vanilla JavaScript App
+# מדברים! – אימון דיבור וקריאה באנגלית ובספרדית
 
-[Azure Static Web Apps](https://docs.microsoft.com/azure/static-web-apps/overview) allows you to easily build JavaScript apps in minutes. Use this repo with the [quickstart](https://docs.microsoft.com/azure/static-web-apps/getting-started?tabs=vanilla-javascript) to build and customize a new static site.
+אפליקציית ווב (HTML/JS ללא build) לאימון הגייה, קריאה ושיחה, עם משוב מבינה מלאכותית (Claude) בכתב ובדיבור במקביל.
 
-This repo is used as a starter for a _very basic_ HTML web application using no front-end frameworks.
+## יכולות
+- **שפות:** אנגלית או ספרדית (כולל בחירת מבטא: אמריקאי/בריטי/אוסטרלי, ספרד/מקסיקו).
+- **4 רמות:** מתחיל (מילים) · בסיסי (צירופים) · בינוני (משפטים) · מתקדם (משפטים מורכבים).
+- **נושאים לבחירה:** 12 נושאים מוכנים + "נושא משלי" חופשי.
+- **קריאה בקול:** האזנה לדוגמה (רגיל/לאט), הקלטה, סימון צבעוני של כל מילה (נכון/קרוב/שגוי/חסר), ציון 0–100.
+- **משוב AI:** הסבר על הטעויות, תיקון הגייה לכל מילה, תעתיק בעברית ("נשמע כמו") והשמעת ההגייה הנכונה. המשוב מוצג ומושמע בו-זמנית.
+- **שיחה חופשית:** שיחה קולית עם Claude על הנושא. כל טעות מתוקנת ומוסברת, ויש הצעה לתשובה.
+- **עברית:** משוב בעברית, בשפת התרגול או בשתיהן, ותרגום לעברית לכל תרגיל ולכל תשובה.
+- **חלון הגדרות:** מפתח API, מודל, רמת הקפדה, שפת המשוב בכתב ובדיבור, בחירת קולות ומהירות, השמעה אוטומטית ואיפוס התקדמות.
 
-This repo has a dev container. This means if you open it inside a [GitHub Codespace](https://github.com/features/codespaces), or using [VS Code with the remote containers extension](https://code.visualstudio.com/docs/remote/containers), it will be opened inside a container with all the dependencies already installed.
+בלי מפתח API האפליקציה עובדת עם מאגר תרגילים מובנה ומשוב בסיסי מקומי.
+
+## הרצה
+```bash
+npm start   # או כל שרת סטטי שמגיש את תיקיית src
+```
+פתחו את http://localhost:8000 ב-Chrome, Edge או Safari (שם יש תמיכה בזיהוי דיבור). הזינו מפתח API של Claude ב⚙️ הגדרות.
+
+## מבנה
+- `src/index.html`, `src/styles.css` – ממשק בעברית (RTL)
+- `src/app.js` – לוגיקת המסכים וההגדרות
+- `src/ai.js` – קריאות ל-Claude (יצירת תרגילים, משוב הגייה, שיחה) עם פלט JSON מובנה
+- `src/speech.js` – זיהוי דיבור והקראה (Web Speech API)
+- `src/scoring.js` – השוואת מילים מקומית
+- `src/content.js` – רמות, נושאים ומאגר תרגילים מובנה
+
+> המפתח נשמר ב-localStorage ונשלח ישירות מהדפדפן ל-Anthropic. זה מתאים לשימוש אישי. אם מפרסמים את האתר לאחרים, עדיף להעביר את הקריאות דרך שרת (למשל Azure Functions בתיקיית `api`) כדי לא לחשוף מפתח.
