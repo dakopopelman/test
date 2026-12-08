@@ -1,0 +1,172 @@
+# Kodi Media Center language file
+# Addon Name: Home Hub
+# Addon id: plugin.program.homehub
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.program.homehub\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 00:00+0000\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30000"
+msgid "Connection"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Smart-home system"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Demo home"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Home Assistant"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Home Assistant address"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Long-lived access token"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Verify HTTPS certificate"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Timeout (seconds)"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Test connection"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Reset the demo home"
+msgstr ""
+
+msgctxt "#30020"
+msgid "Display"
+msgstr ""
+
+msgctxt "#30021"
+msgid "Show sensors and detectors"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Show a notification after each action"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Ask before unlocking doors"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Cinema mode"
+msgstr ""
+
+msgctxt "#30031"
+msgid "Enable cinema mode"
+msgstr ""
+
+msgctxt "#30032"
+msgid "Room to dim (empty = every light)"
+msgstr ""
+
+msgctxt "#30033"
+msgid "Choose room…"
+msgstr ""
+
+msgctxt "#30034"
+msgid "Brightness while playing"
+msgstr ""
+
+msgctxt "#30035"
+msgid "Brightness while paused"
+msgstr ""
+
+msgctxt "#30036"
+msgid "Restore lights when playback stops"
+msgstr ""
+
+msgctxt "#30037"
+msgid "Ignore videos shorter than (minutes)"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Where your devices come from. The demo home needs no hardware."
+msgstr ""
+
+msgctxt "#30104"
+msgid "For example http://192.168.1.20:8123 or your Nabu Casa URL."
+msgstr ""
+
+msgctxt "#30105"
+msgid "In Home Assistant: your profile, Security tab, Long-lived access tokens, Create token."
+msgstr ""
+
+msgctxt "#30106"
+msgid "Turn off only for self-signed certificates on your own network."
+msgstr ""
+
+msgctxt "#30107"
+msgid "How long to wait for the hub to answer."
+msgstr ""
+
+msgctxt "#30108"
+msgid "Checks the connection with the settings above."
+msgstr ""
+
+msgctxt "#30109"
+msgid "Puts every demo device back to its starting state."
+msgstr ""
+
+msgctxt "#30121"
+msgid "List temperature sensors, door and motion detectors."
+msgstr ""
+
+msgctxt "#30122"
+msgid "Pops up a short confirmation such as \"Kitchen Light turned on\"."
+msgstr ""
+
+msgctxt "#30123"
+msgid "Shows a yes/no question before any lock is opened."
+msgstr ""
+
+msgctxt "#30131"
+msgid "Dims the lights when a video starts playing in Kodi."
+msgstr ""
+
+msgctxt "#30132"
+msgid "Name of the room whose lights are dimmed."
+msgstr ""
+
+msgctxt "#30133"
+msgid "Pick the room from your home."
+msgstr ""
+
+msgctxt "#30134"
+msgid "0% turns the lights off."
+msgstr ""
+
+msgctxt "#30135"
+msgid "Lights come up a little so you can grab a snack."
+msgstr ""
+
+msgctxt "#30136"
+msgid "Puts every light back exactly as it was before the video."
+msgstr ""
+
+msgctxt "#30137"
+msgid "Avoids dimming for trailers and short clips. 0 = always."
+msgstr ""

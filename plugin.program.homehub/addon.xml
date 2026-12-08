@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.program.homehub" name="Home Hub" version="1.0.0" provider-name="Home Hub contributors">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Control your smart home from Kodi</summary>
+    <description lang="en_GB">A smart-home dashboard for your TV. Browse rooms and device types, switch lights, dim them, change colours, set the thermostat, open blinds, lock doors and run routines with the remote, or type commands such as "turn off the kitchen lights". Cinema mode dims the lights when a film starts and puts them back when it stops.
+
+Works with Home Assistant (which connects to almost every smart-home brand, Google Nest and Chromecast included) and comes with a demo home so you can try it straight away.</description>
+    <disclaimer lang="en_GB">Not affiliated with Google or Home Assistant.</disclaimer>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/dakopopelman/test</source>
+    <news>1.0.0: first release.</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+      <screenshot>resources/screenshots/screenshot-01-home.jpg</screenshot>
+      <screenshot>resources/screenshots/screenshot-02-room.jpg</screenshot>
+      <screenshot>resources/screenshots/screenshot-03-controls.jpg</screenshot>
+    </assets>
+  </extension>
+</addon>

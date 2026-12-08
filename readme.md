@@ -1,7 +1,12 @@
-# Vanilla JavaScript App
+# Home Hub for Kodi
 
-[Azure Static Web Apps](https://docs.microsoft.com/azure/static-web-apps/overview) allows you to easily build JavaScript apps in minutes. Use this repo with the [quickstart](https://docs.microsoft.com/azure/static-web-apps/getting-started?tabs=vanilla-javascript) to build and customize a new static site.
+This repository contains **[Home Hub](plugin.program.homehub/README.md)**, a
+Kodi add-on for controlling your smart home from the TV: lights, plugs,
+thermostats, blinds, locks, media players and routines. It also has typed or
+dictated commands and a "cinema mode" that dims the lights while a film plays.
 
-This repo is used as a starter for a _very basic_ HTML web application using no front-end frameworks.
+* Add-on source: [`plugin.program.homehub/`](plugin.program.homehub)
+* Build an installable zip: `python3 tools/build_zip.py`, which writes `dist/plugin.program.homehub-<version>.zip`
+* Run the tests: `cd plugin.program.homehub && python3 -m pytest -q`
 
-This repo has a dev container. This means if you open it inside a [GitHub Codespace](https://github.com/features/codespaces), or using [VS Code with the remote containers extension](https://code.visualstudio.com/docs/remote/containers), it will be opened inside a container with all the dependencies already installed.
+The original static-site starter is still in `src/` (start it with `npm start`).
